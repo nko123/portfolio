@@ -27,9 +27,35 @@ Every card game night has the same argument: "That's not allowed." "Yes it is." 
 
 ## What RefBot does
 
+:::: {.cs-split}
+::: {.cs-split-text}
 - **Ask a rule:** type a question like "How many cards does each person get?" and get the answer with the rulebook page it comes from.
 - **Check a play:** describe a disputed play in words and get a ruling (legal, illegal or can't tell) with the cited rule.
 - **Camera review:** prop the phone up and let it watch. It keeps the last 30 seconds of silent video on the phone and only uploads a clip when you tap Review.
+:::
+
+```{=html}
+<figure class="cs-phone">
+  <img src="../assets/img/refbot-app.jpg" alt="RefBot's home screen on an iPhone: an Ask a rule / Check a play toggle, a game picker set to Auto-detect, a question box, a Camera review button and suggested questions" loading="lazy">
+  <figcaption>The RefBot home screen</figcaption>
+</figure>
+```
+::::
+
+## Watch the demo
+
+We filmed RefBot during a real game of UNO: looking up a rule, checking a disputed Wild Draw Four, and reviewing plays with the camera.
+
+```{=html}
+<figure class="cs-video">
+  <video controls preload="metadata" playsinline poster="../assets/video/refbot-demo-poster.jpg">
+    <source src="../assets/video/refbot-demo.mp4" type="video/mp4">
+    <track kind="captions" src="../assets/video/refbot-demo.vtt" srclang="en" label="English" default>
+    Your browser can't play this video. <a href="../assets/video/refbot-demo.mp4">Download the demo (MP4)</a>.
+  </video>
+  <figcaption>RefBot demo · 5 min 52 s · captions on</figcaption>
+</figure>
+```
 
 ## My part
 

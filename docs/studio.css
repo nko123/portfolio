@@ -177,6 +177,12 @@ section.featured, #quarto-content section.featured { padding: 4.5rem 0 4.5rem; o
 .res b { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 2.1rem; color: var(--teal); display: block; line-height: 1; }
 .res span { font-size: .85rem; display: block; margin-top: .4rem; }
 .res i { font: .75rem "IBM Plex Mono", monospace; color: var(--soft); font-style: normal; display: block; margin-top: .5rem; }
+.cs-split { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 2.5rem; align-items: center; }
+.cs-phone, .cs-video { margin: 0; }
+.cs-phone img { display: block; width: 100%; border-radius: 12% / 5.7%; box-shadow: 0 24px 48px -24px rgba(16,48,44,.55); }
+.cs-phone figcaption, .cs-video figcaption { font: .75rem "IBM Plex Mono", monospace; color: var(--soft); text-align: center; margin-top: .7rem; }
+.cs-video { margin: 1rem 0 1.5rem; }
+.cs-video video { display: block; width: 100%; aspect-ratio: 16/9; border-radius: 12px; background: #0b2f2a; }
 .methods { display: flex; flex-wrap: wrap; gap: 6px; margin: .5rem 0 1rem; }
 .methods span { font: .78rem "IBM Plex Mono", monospace; background: var(--mist); padding: 4px 10px; border-radius: 6px; }
 .quarto-title-block .quarto-title h1.title { font-size: clamp(2.4rem, 5vw, 3.8rem); line-height: 1.02; }
@@ -215,6 +221,8 @@ main h2.anchored, main .h2 { border-bottom: 0; }
   .pcard.big .pimg { min-height: 220px; }
   .pcard.big h3 { font-size: 2.1rem; }
   .about .portrait-wrap { max-width: 320px; }
+  .cs-split { grid-template-columns: 1fr; gap: 1.5rem; }
+  .cs-phone { max-width: 240px; margin-inline: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
   .xjob article, .pcard, .wcard, .pimg img, .btn-pill { transition: none; }
