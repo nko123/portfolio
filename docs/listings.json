@@ -2,6 +2,9 @@
   {
     "listing": "/work.html",
     "items": [
+      "/projects/enron-semantic-search.html",
+      "/projects/refbot.html",
+      "/projects/eenie-meenie-movies.html",
       "/projects/vanishing-entry-point.html",
       "/projects/voter-turnout.html",
       "/projects/menendez-narratives.html",

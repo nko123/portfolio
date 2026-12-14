@@ -1,17 +1,38 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "Business training, data science tools.",
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Résumé",
     "section": "",
-    "text": "About\n    Business training, data science tools.\n    I started out as an accounting major at the University of Ottawa, quickly realized it wasn’t for me, and switched to business technology management. Then I spent two years at the Department of National Defence turning SAP and CRM data into dashboards and automations people actually used.\n    That work showed me how much a good question and clean data matter. I came to Georgetown for the statistics and machine learning, and now I build data pipelines and dashboards for the School of Medicine. In between, I automated subscription and newsletter reporting at AL-Monitor.\n    I like problems where the hard part is getting the data right: reconciling sources that don’t agree, catching the records a report silently drops, and turning the result into something a busy person can read in a minute.\n    Outside of data, I love horse riding. Every new place I visit, I try to find a ranch and take the horses out for a ride.\n    \n      Analysis & MLRegression, classification, clustering (K-Means, DBSCAN), PCA, t-SNE, NLP (TF-IDF, sentiment, topic modeling), A/B testing, Bayesian inference, ARIMA\n      Languages & dataPython (pandas, NumPy, scikit-learn, PyTorch, NLTK), R (tidyverse, ggplot2), SQL, PostgreSQL, REST APIs, ETL pipelines, D3.js\n      BI & platformsPower BI (DAX, star schemas), Looker Studio, Power Apps, Power Automate, Microsoft Fabric, Azure DevOps, AWS, Git\n    \n    \n      See my work\n      Résumé\n      Download PDF ↓"
+    "text": "Download PDF ↓"
   },
   {
-    "objectID": "work.html",
-    "href": "work.html",
-    "title": "Work",
-    "section": "",
-    "text": "Data viz · D3\n\n\nDSAN 5200 · Georgetown\nThe Vanishing Entry Point\nWhy the job market got harder for new grads. Five public datasets in an interactive story with Chart.js and a D3 explorer of 74 majors.\n46% fewer hires than postings implied\nCase study →\n\n\n\n\n\n\nStatistics · R\n\n\nDSAN 5100 · Georgetown\nWhat actually drives Americans to vote?\n23 elections in six states, tested against unemployment, housing prices, crime and Election Day weather.\n+5.47 pts swing vs. blue states, p = 0.0012\nCase study →\n\n\n\n\n\n\nNLP · Python\n\n\nDSAN 5000 · Georgetown\nThe Menendez Brothers, from courtroom to comments section\n2,840 news articles, archives and YouTube comments tracing 35 years of shifting public narrative.\n96.8% test accuracy, Naive Bayes classifier\nCase study →\n\n\n\n\n\n\nSQL · PostgreSQL\n\n\nDSAN 6300 · Georgetown\nA deep dive into U.S. airline performance\nA dimensional model over 600,000+ DOT flight records, queried in PostgreSQL and charted in R.\n2,620 min longest delay found\nCase study →\n\n\n\n\n\nR\nBI & automation\n\n\nDepartment of National Defence\nRequest intake portal\nMicrosoft Forms, Power Automate and Azure DevOps wired together to standardize request intake and tracking.\n80% less manual data entry\nCase study →\n\n\n\n\n\nB\nWeb · SQL\n\n\nuOttawa · ADM 4379\nBinge: a movie review web app\nA responsive SQL-backed movie review app over 20,000+ records, built with HTML, CSS and PHP.\n30% faster feature response after query tuning\nCase study →\n\n\n\n\n\nC\nData mining\n\n\nuOttawa · ADM 3308\nClustering 5,456 travel reviews\nK-Means on 5,456 Google reviews to find customer sentiment segments for content personalization.\n5,456 Google reviews clustered\nCase study →\n\n\n\n\n\nW\nPython\n\n\nuOttawa · ADM 4311\nWoof Woof: a dog adoption app\nA Jupyter-based Python app with login, service search and an adoption workflow, built from core data structures.\nPython lists, dictionaries and control flow\nCase study →\n\n\n\n\nNo matching items"
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Résumé",
+    "section": "Experience",
+    "text": "Experience\n\nWork-Study Data Scientist\nGeorgetown University School of Medicine · Washington, DC · July 2026 – Present\n\nModeled 6 years of residency readiness survey data as a star schema (fact and dimension tables across 17 competencies), powering a multi-page dashboard comparing Georgetown against national results\nBuilt a Python pipeline that ingests national and school-level survey data into one dataset, replacing manual Excel cleanup\nBuilt a Net Readiness Score to benchmark Georgetown against national results across 17 competencies, weighting by respondent count so small specialties don’t distort Georgetown vs. national comparisons\nAutomated a manual process for combining clinical exam score reports across 6 clerkships into one historical dataset going back to 2016, with built-in quality checks to keep records accurate\nCommunicated findings to non-technical stakeholders through dashboards, slide decks, and written summaries\n\n\n\nAnalytics & Data Intern\nAL-Monitor · Washington, DC · April 2026 – August 2026\n\nBuilt Python pipelines pulling subscription data (subscriber counts, MRR, churn) from the Chargebee API to automate the monthly KPI report, eliminating about 3 hours of manual downloading, reformatting, and charting per report\nAutomated the Waterfall report, an overview of subscription health across individual, group, and omnichannel plans\nIngested newsletter campaign performance data from the Campaign Monitor API into a clean dataset for marketing reporting\nPartnered with 3 senior editors to scope their reporting needs and built a Looker Studio report that brings article and campaign performance data into one place, supporting data-driven content decisions\nMaintained daily and monthly Looker Studio dashboards and delivered data pulls and ad hoc analysis on subscriber, newsletter, and article performance for editorial, marketing, and leadership teams\n\n\n\nData Analyst\nDepartment of National Defence · Ottawa, Ontario · September 2023 – August 2025\n\nWrote SQL to transform 500K+ records from SAP ERP, SQL warehouses, Lakehouse, and CRM sources for Power BI\nCreated and maintained Power BI dashboards and Excel-based reporting tools used by 200+ stakeholders\nBuilt PowerPoint briefings on KPIs and performance insights, presenting findings to all levels of the organization\nWorked with data engineers and SMEs to turn business requirements into pipeline specs and data models feeding Power BI\nCleaned and validated large operational datasets (duplicates, missing values, inconsistencies) and documented business rules\nBuilt an intake portal with Power Automate and Azure DevOps that reduced manual data entry by 80%"
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Résumé",
+    "section": "Education",
+    "text": "Education\n\nMaster of Science in Data Science and Analytics\nGeorgetown University · Washington, DC · August 2025 – May 2027\nRelevant coursework: Database Systems, Machine Learning, Data Visualization, Probability & Statistics, NLP\n\n\nHonours Bachelor of Commerce, Business Technology Management\nUniversity of Ottawa · Ottawa, Ontario · September 2020 – December 2024"
+  },
+  {
+    "objectID": "resume.html#skills",
+    "href": "resume.html#skills",
+    "title": "Résumé",
+    "section": "Skills",
+    "text": "Skills\nData modeling & SQL: SQL data modeling (joins, aggregations, data validation), PostgreSQL, dimensional modeling (star schema, fact and dimension tables), data documentation\nBI & reporting: Looker Studio, Power BI (DAX, Power Query), Tableau, Google Analytics, Excel and Google Sheets (pivot tables, XLOOKUP), KPI reporting, dashboard design\nProgramming & pipelines: Python (pandas, NumPy, Jupyter), REST APIs (Chargebee, Campaign Monitor, Microsoft Graph), ETL pipelines, workflow automation, R, Git/GitHub\nMarketing & business data: Marketing analytics, subscription metrics (MRR, churn, subscriber growth), newsletter campaign performance, audience engagement\nMethods & practices: Data quality validation, root-cause analysis, requirements gathering, cross-functional collaboration"
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Résumé",
+    "section": "Projects",
+    "text": "Projects\n\nU.S. Airline Performance Analysis\nGeorgetown University · DSAN 6300 (Database Systems)\n\nDesigned a dimensional model (fact and dimension tables) in PostgreSQL and used SQL to analyze 600,000+ flight records\nDocumented data sources, query logic, and methodology, and built an interactive dashboard for a non-technical audience\n\n\n\nMenendez Brothers Media Narrative Analysis\nGeorgetown University · DSAN 5000\n\nBuilt ETL pipelines integrating Guardian, YouTube Data, Google Trends APIs and OCR text, processing 8,300+ raw files\nDesigned data schemas and model-ready tables for repeatable analysis of sentiment and audience behavior trends"
   },
   {
     "objectID": "projects/review-clustering.html",
@@ -40,6 +61,104 @@
     "title": "Clustering 5,456 travel reviews",
     "section": "Results",
     "text": "Results\nThe clusters separated distinct preference segments and the factors driving satisfaction in each, which led to recommendations for targeting and content strategy.\n← All projects"
+  },
+  {
+    "objectID": "projects/request-portal.html",
+    "href": "projects/request-portal.html",
+    "title": "Request intake portal",
+    "section": "",
+    "text": "WhereDepartment of National Defence\n  RoleData Analyst\n  Volume100+ requests a month\n  ToolsForms, Power Automate, Azure DevOps, Teams"
+  },
+  {
+    "objectID": "projects/request-portal.html#the-problem",
+    "href": "projects/request-portal.html#the-problem",
+    "title": "Request intake portal",
+    "section": "The problem",
+    "text": "The problem\nRequests arrived through email and chat in different formats, so each one had to be retyped into a tracker by hand. Status was hard to see and tasks slipped."
+  },
+  {
+    "objectID": "projects/request-portal.html#what-i-built",
+    "href": "projects/request-portal.html#what-i-built",
+    "title": "Request intake portal",
+    "section": "What I built",
+    "text": "What I built\nA structured intake form in Microsoft Forms feeds Power Automate flows that create and route Azure DevOps work items and post updates to Teams. Every request gets the same fields, an owner and a visible status."
+  },
+  {
+    "objectID": "projects/request-portal.html#results",
+    "href": "projects/request-portal.html#results",
+    "title": "Request intake portal",
+    "section": "Results",
+    "text": "Results\n\n  80%less manual data entryintake automation\n  50%fewer task delaysrouting + visibility\n  100+requests tracked each monthAzure DevOps\n\n← All projects"
+  },
+  {
+    "objectID": "projects/binge-movie-app.html",
+    "href": "projects/binge-movie-app.html",
+    "title": "Binge: a movie review web app",
+    "section": "",
+    "text": "CourseADM 4379, University of Ottawa\n  Data20,000+ movie records\n  StackHTML, CSS, JavaScript, PHP, SQL\n  Result30% faster responses"
+  },
+  {
+    "objectID": "projects/binge-movie-app.html#what-it-is",
+    "href": "projects/binge-movie-app.html#what-it-is",
+    "title": "Binge: a movie review web app",
+    "section": "What it is",
+    "text": "What it is\nA full-stack site for browsing and reviewing movies, with user accounts, review submission and search over a large movie database."
+  },
+  {
+    "objectID": "projects/binge-movie-app.html#how-it-works",
+    "href": "projects/binge-movie-app.html#how-it-works",
+    "title": "Binge: a movie review web app",
+    "section": "How it works",
+    "text": "How it works\n\nSQL database of 20,000+ movie records, with indexed and rewritten queries\nPHP back end for authentication and reviews\nResponsive front end for desktop and mobile"
+  },
+  {
+    "objectID": "projects/binge-movie-app.html#results",
+    "href": "projects/binge-movie-app.html#results",
+    "title": "Binge: a movie review web app",
+    "section": "Results",
+    "text": "Results\nQuery optimization and better data structures improved feature response time by 30%.\n\n  Open the live site ↗\n  ← All projects"
+  },
+  {
+    "objectID": "projects/menendez-narratives.html",
+    "href": "projects/menendez-narratives.html",
+    "title": "The Menendez Brothers, from courtroom to comments section",
+    "section": "",
+    "text": "TypeSemester project\n  CourseDSAN 5000, Data Science & Analytics\n  Data2,840+ documents · 1989–2024\n  ToolsPython, scikit-learn, NLTK"
+  },
+  {
+    "objectID": "projects/menendez-narratives.html#the-question",
+    "href": "projects/menendez-narratives.html#the-question",
+    "title": "The Menendez Brothers, from courtroom to comments section",
+    "section": "The question",
+    "text": "The question\nIn 1989 Lyle and Erik Menendez killed their parents in Beverly Hills. Coverage moved from tabloid sensation to a Netflix-era reappraisal of abuse and justice. I measured how that narrative changed across three decades and across platforms."
+  },
+  {
+    "objectID": "projects/menendez-narratives.html#data",
+    "href": "projects/menendez-narratives.html#data",
+    "title": "The Menendez Brothers, from courtroom to comments section",
+    "section": "Data",
+    "text": "Data\nA pipeline pulling 2,840+ documents from the Guardian API, the YouTube Data API v3 and historical archives, cleaned through a repeatable ETL workflow."
+  },
+  {
+    "objectID": "projects/menendez-narratives.html#method",
+    "href": "projects/menendez-narratives.html#method",
+    "title": "The Menendez Brothers, from courtroom to comments section",
+    "section": "Method",
+    "text": "Method\nTF-IDFMultinomial Naive Bayeslogistic regressionK-MeansPCAt-SNEsentiment analysis\nSupervised models classified documents by source and era, tuned with hyperparameter search and feature selection. Unsupervised methods reduced 2,000+ TF-IDF features into three interpretable narrative clusters."
+  },
+  {
+    "objectID": "projects/menendez-narratives.html#results",
+    "href": "projects/menendez-narratives.html#results",
+    "title": "The Menendez Brothers, from courtroom to comments section",
+    "section": "Results",
+    "text": "Results\n\n  96.8%test accuracy after tuningMultinomial Naive Bayes\n  3distinct narrative clusters from 2,000+ featuresK-Means + t-SNE\n  0.4point sentiment gap, journalism vs. social mediasentiment model"
+  },
+  {
+    "objectID": "projects/menendez-narratives.html#what-it-means",
+    "href": "projects/menendez-narratives.html#what-it-means",
+    "title": "The Menendez Brothers, from courtroom to comments section",
+    "section": "What it means",
+    "text": "What it means\nTraditional journalism and social media tell measurably different stories about the same case. The clusters trace the shift from tabloid framing toward conversations about abuse, male victimization and criminal-justice reform.\n\n  Read the full project ↗\n  ← All projects"
   },
   {
     "objectID": "projects/airline-performance.html",
@@ -154,109 +273,46 @@
     "text": "What it means\nTurnout responds to the conditions voters live in, not only to partisanship. Campaigns can use local economic conditions to understand which issues will move people to vote.\n\n  Read the full report ↗\n  ← All projects"
   },
   {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Résumé",
+    "objectID": "projects/eenie-meenie-movies.html",
+    "href": "projects/eenie-meenie-movies.html",
+    "title": "Eenie Meenie Movies",
     "section": "",
-    "text": "Download PDF ↓"
+    "text": "TeamEllie Byrd, Erin Brzusek, Noelle Martell & Nkem Okweye\n  CourseDSAN 6700, Machine Learning App Deployment\n  Data~30,000 movies (IMDb lists + TMDB API)\n  ToolsFastAPI, Qdrant, Docker, Caddy, Prometheus, Grafana"
   },
   {
-    "objectID": "resume.html#experience",
-    "href": "resume.html#experience",
-    "title": "Résumé",
-    "section": "Experience",
-    "text": "Experience\n\nWork-Study Data Scientist\nGeorgetown University School of Medicine · Washington, DC · July 2026 – Present\n\nModeled 6 years of residency readiness survey data as a star schema (fact and dimension tables across 17 competencies), powering a multi-page dashboard comparing Georgetown against national results\nBuilt a Python pipeline that ingests national and school-level survey data into one dataset, replacing manual Excel cleanup\nBuilt a Net Readiness Score to benchmark Georgetown against national results across 17 competencies, weighting by respondent count so small specialties don’t distort Georgetown vs. national comparisons\nAutomated a manual process for combining clinical exam score reports across 6 clerkships into one historical dataset going back to 2016, with built-in quality checks to keep records accurate\nCommunicated findings to non-technical stakeholders through dashboards, slide decks, and written summaries\n\n\n\nAnalytics & Data Intern\nAL-Monitor · Washington, DC · April 2026 – August 2026\n\nBuilt Python pipelines pulling subscription data (subscriber counts, MRR, churn) from the Chargebee API to automate the monthly KPI report, eliminating about 3 hours of manual downloading, reformatting, and charting per report\nAutomated the Waterfall report, an overview of subscription health across individual, group, and omnichannel plans\nIngested newsletter campaign performance data from the Campaign Monitor API into a clean dataset for marketing reporting\nPartnered with 3 senior editors to scope their reporting needs and built a Looker Studio report that brings article and campaign performance data into one place, supporting data-driven content decisions\nMaintained daily and monthly Looker Studio dashboards and delivered data pulls and ad hoc analysis on subscriber, newsletter, and article performance for editorial, marketing, and leadership teams\n\n\n\nData Analyst\nDepartment of National Defence · Ottawa, Ontario · September 2023 – August 2025\n\nWrote SQL to transform 500K+ records from SAP ERP, SQL warehouses, Lakehouse, and CRM sources for Power BI\nCreated and maintained Power BI dashboards and Excel-based reporting tools used by 200+ stakeholders\nBuilt PowerPoint briefings on KPIs and performance insights, presenting findings to all levels of the organization\nWorked with data engineers and SMEs to turn business requirements into pipeline specs and data models feeding Power BI\nCleaned and validated large operational datasets (duplicates, missing values, inconsistencies) and documented business rules\nBuilt an intake portal with Power Automate and Azure DevOps that reduced manual data entry by 80%"
-  },
-  {
-    "objectID": "resume.html#education",
-    "href": "resume.html#education",
-    "title": "Résumé",
-    "section": "Education",
-    "text": "Education\n\nMaster of Science in Data Science and Analytics\nGeorgetown University · Washington, DC · August 2025 – May 2027\nRelevant coursework: Database Systems, Machine Learning, Data Visualization, Probability & Statistics, NLP\n\n\nHonours Bachelor of Commerce, Business Technology Management\nUniversity of Ottawa · Ottawa, Ontario · September 2020 – December 2024"
-  },
-  {
-    "objectID": "resume.html#skills",
-    "href": "resume.html#skills",
-    "title": "Résumé",
-    "section": "Skills",
-    "text": "Skills\nData modeling & SQL: SQL data modeling (joins, aggregations, data validation), PostgreSQL, dimensional modeling (star schema, fact and dimension tables), data documentation\nBI & reporting: Looker Studio, Power BI (DAX, Power Query), Tableau, Google Analytics, Excel and Google Sheets (pivot tables, XLOOKUP), KPI reporting, dashboard design\nProgramming & pipelines: Python (pandas, NumPy, Jupyter), REST APIs (Chargebee, Campaign Monitor, Microsoft Graph), ETL pipelines, workflow automation, R, Git/GitHub\nMarketing & business data: Marketing analytics, subscription metrics (MRR, churn, subscriber growth), newsletter campaign performance, audience engagement\nMethods & practices: Data quality validation, root-cause analysis, requirements gathering, cross-functional collaboration"
-  },
-  {
-    "objectID": "resume.html#projects",
-    "href": "resume.html#projects",
-    "title": "Résumé",
-    "section": "Projects",
-    "text": "Projects\n\nU.S. Airline Performance Analysis\nGeorgetown University · DSAN 6300 (Database Systems)\n\nDesigned a dimensional model (fact and dimension tables) in PostgreSQL and used SQL to analyze 600,000+ flight records\nDocumented data sources, query logic, and methodology, and built an interactive dashboard for a non-technical audience\n\n\n\nMenendez Brothers Media Narrative Analysis\nGeorgetown University · DSAN 5000\n\nBuilt ETL pipelines integrating Guardian, YouTube Data, Google Trends APIs and OCR text, processing 8,300+ raw files\nDesigned data schemas and model-ready tables for repeatable analysis of sentiment and audience behavior trends"
-  },
-  {
-    "objectID": "projects/request-portal.html",
-    "href": "projects/request-portal.html",
-    "title": "Request intake portal",
-    "section": "",
-    "text": "WhereDepartment of National Defence\n  RoleData Analyst\n  Volume100+ requests a month\n  ToolsForms, Power Automate, Azure DevOps, Teams"
-  },
-  {
-    "objectID": "projects/request-portal.html#the-problem",
-    "href": "projects/request-portal.html#the-problem",
-    "title": "Request intake portal",
-    "section": "The problem",
-    "text": "The problem\nRequests arrived through email and chat in different formats, so each one had to be retyped into a tracker by hand. Status was hard to see and tasks slipped."
-  },
-  {
-    "objectID": "projects/request-portal.html#what-i-built",
-    "href": "projects/request-portal.html#what-i-built",
-    "title": "Request intake portal",
-    "section": "What I built",
-    "text": "What I built\nA structured intake form in Microsoft Forms feeds Power Automate flows that create and route Azure DevOps work items and post updates to Teams. Every request gets the same fields, an owner and a visible status."
-  },
-  {
-    "objectID": "projects/request-portal.html#results",
-    "href": "projects/request-portal.html#results",
-    "title": "Request intake portal",
-    "section": "Results",
-    "text": "Results\n\n  80%less manual data entryintake automation\n  50%fewer task delaysrouting + visibility\n  100+requests tracked each monthAzure DevOps\n\n← All projects"
-  },
-  {
-    "objectID": "projects/menendez-narratives.html",
-    "href": "projects/menendez-narratives.html",
-    "title": "The Menendez Brothers, from courtroom to comments section",
-    "section": "",
-    "text": "TypeSemester project\n  CourseDSAN 5000, Data Science & Analytics\n  Data2,840+ documents · 1989–2024\n  ToolsPython, scikit-learn, NLTK"
-  },
-  {
-    "objectID": "projects/menendez-narratives.html#the-question",
-    "href": "projects/menendez-narratives.html#the-question",
-    "title": "The Menendez Brothers, from courtroom to comments section",
+    "objectID": "projects/eenie-meenie-movies.html#the-question",
+    "href": "projects/eenie-meenie-movies.html#the-question",
+    "title": "Eenie Meenie Movies",
     "section": "The question",
-    "text": "The question\nIn 1989 Lyle and Erik Menendez killed their parents in Beverly Hills. Coverage moved from tabloid sensation to a Netflix-era reappraisal of abuse and justice. I measured how that narrative changed across three decades and across platforms."
+    "text": "The question\nPicking a movie as a group takes longer than watching one. We wanted an app where each person privately writes what they’re in the mood for (“cozy and funny”, “a clever twist”) and the app finds the movie where everyone’s picks overlap."
   },
   {
-    "objectID": "projects/menendez-narratives.html#data",
-    "href": "projects/menendez-narratives.html#data",
-    "title": "The Menendez Brothers, from courtroom to comments section",
-    "section": "Data",
-    "text": "Data\nA pipeline pulling 2,840+ documents from the Guardian API, the YouTube Data API v3 and historical archives, cleaned through a repeatable ETL workflow."
+    "objectID": "projects/eenie-meenie-movies.html#how-it-works",
+    "href": "projects/eenie-meenie-movies.html#how-it-works",
+    "title": "Eenie Meenie Movies",
+    "section": "How it works",
+    "text": "How it works\nbge-small-en-v1.5 embeddingsQdrant vector searchNash group scoringFastAPI background jobsDocker ComposeCaddy HTTPSPrometheus · GrafanaLocustGitHub Actions CI\nEach mood is embedded and searched against about 30,000 movie descriptions in a Qdrant vector database. Candidates are scored for the whole group with the Nash rule (a geometric mean), so one person can’t be ignored to please the others. The app runs as six Docker containers on a Jetstream2 cloud VM, with rate limits, a monitored reliability target, and a CI pipeline that lints, type checks, tests, scans for secrets and builds the images."
   },
   {
-    "objectID": "projects/menendez-narratives.html#method",
-    "href": "projects/menendez-narratives.html#method",
-    "title": "The Menendez Brothers, from courtroom to comments section",
-    "section": "Method",
-    "text": "Method\nTF-IDFMultinomial Naive Bayeslogistic regressionK-MeansPCAt-SNEsentiment analysis\nSupervised models classified documents by source and era, tuned with hyperparameter search and feature selection. Unsupervised methods reduced 2,000+ TF-IDF features into three interpretable narrative clusters."
+    "objectID": "projects/eenie-meenie-movies.html#my-part",
+    "href": "projects/eenie-meenie-movies.html#my-part",
+    "title": "Eenie Meenie Movies",
+    "section": "My part",
+    "text": "My part\n\nThe whole front end. I designed and built the web app in HTML, CSS and JavaScript, served from FastAPI and connected to the group recommendation API. I redesigned it and fixed the issues that came up in user testing.\nHTTPS and friendlier errors. I set up Caddy so the server only exposes ports 80 and 443, and added retry handling with a countdown when the API is busy (429 and 503 responses).\nBackups. I wrote the Qdrant backup and restore scripts and ran the restore test on the live VM.\nDocumentation. I drew the solution and technical architecture diagrams, and wrote the runbook, project docs and docstrings across the codebase."
   },
   {
-    "objectID": "projects/menendez-narratives.html#results",
-    "href": "projects/menendez-narratives.html#results",
-    "title": "The Menendez Brothers, from courtroom to comments section",
+    "objectID": "projects/eenie-meenie-movies.html#results",
+    "href": "projects/eenie-meenie-movies.html#results",
+    "title": "Eenie Meenie Movies",
     "section": "Results",
-    "text": "Results\n\n  96.8%test accuracy after tuningMultinomial Naive Bayes\n  3distinct narrative clusters from 2,000+ featuresK-Means + t-SNE\n  0.4point sentiment gap, journalism vs. social mediasentiment model"
+    "text": "Results\n\n  +87.5%nDCG@10 for vector search over a BM25 keyword baselineMovieLens Tag Genome queries\n  +74.4%MRR over the same baselineMovieLens Tag Genome queries\n  3,395requests from 95 simulated users with 0 failuresLocust capacity test\n  4.6 s95th percentile for a full group recommendation under that loadLocust capacity test\n\nThat fits what we expected going in: mood words like “quirky” rarely appear word for word in a plot summary, so keyword search can’t find them, while meaning-based search can."
   },
   {
-    "objectID": "projects/menendez-narratives.html#what-it-means",
-    "href": "projects/menendez-narratives.html#what-it-means",
-    "title": "The Menendez Brothers, from courtroom to comments section",
-    "section": "What it means",
-    "text": "What it means\nTraditional journalism and social media tell measurably different stories about the same case. The clusters trace the shift from tabloid framing toward conversations about abuse, male victimization and criminal-justice reform.\n\n  Read the full project ↗\n  ← All projects"
+    "objectID": "projects/eenie-meenie-movies.html#what-i-learned",
+    "href": "projects/eenie-meenie-movies.html#what-i-learned",
+    "title": "Eenie Meenie Movies",
+    "section": "What I learned",
+    "text": "What I learned\nShipping the model was the easy part. Most of the work was making it dependable: clear messages when the server is busy, backups we had actually restored, and dashboards that told us when something broke before users did.\n\n  See the code ↗\n  ← All projects"
   },
   {
     "objectID": "projects/vanishing-entry-point.html",
@@ -301,31 +357,101 @@
     "text": "What it means\nPostings overstated real demand. Openings surged after 2021 while hiring did not keep pace, so new graduates competed for fewer real jobs than the headlines suggested.\n\n  Explore the live site ↗\n  ← All projects"
   },
   {
-    "objectID": "projects/binge-movie-app.html",
-    "href": "projects/binge-movie-app.html",
-    "title": "Binge: a movie review web app",
+    "objectID": "projects/enron-semantic-search.html",
+    "href": "projects/enron-semantic-search.html",
+    "title": "Searching Enron’s emails by meaning",
     "section": "",
-    "text": "CourseADM 4379, University of Ottawa\n  Data20,000+ movie records\n  StackHTML, CSS, JavaScript, PHP, SQL\n  Result30% faster responses"
+    "text": "TeamNoelle Martell, Hillary Metcheka & Nkem Okweye\n  CourseDSAN 6000, Big Data and Cloud Computing\n  DataEnron Email Corpus, 517,401 raw emails\n  ToolsPySpark, AWS S3 and EC2, Parquet, FAISS"
   },
   {
-    "objectID": "projects/binge-movie-app.html#what-it-is",
-    "href": "projects/binge-movie-app.html#what-it-is",
-    "title": "Binge: a movie review web app",
-    "section": "What it is",
-    "text": "What it is\nA full-stack site for browsing and reviewing movies, with user accounts, review submission and search over a large movie database."
+    "objectID": "projects/enron-semantic-search.html#the-question",
+    "href": "projects/enron-semantic-search.html#the-question",
+    "title": "Searching Enron’s emails by meaning",
+    "section": "The question",
+    "text": "The question\nEnron left behind one of the largest public email collections ever released. Our team asked three questions about how the company communicated as it collapsed: when the network changed, who behaved differently, and what the important emails said. I owned the third: can you find the emails that mattered by searching for their meaning, not their exact words?"
   },
   {
-    "objectID": "projects/binge-movie-app.html#how-it-works",
-    "href": "projects/binge-movie-app.html#how-it-works",
-    "title": "Binge: a movie review web app",
-    "section": "How it works",
-    "text": "How it works\n\nSQL database of 20,000+ movie records, with indexed and rewritten queries\nPHP back end for authentication and reviews\nResponsive front end for desktop and mobile"
+    "objectID": "projects/enron-semantic-search.html#the-pipeline",
+    "href": "projects/enron-semantic-search.html#the-pipeline",
+    "title": "Searching Enron’s emails by meaning",
+    "section": "The pipeline",
+    "text": "The pipeline\nS3 data lake + data martParquetPySparkall-MiniLM-L6-v2FAISSEC2Quarto report\n\nIngestion. I wrote the script that streams the 517,401 raw emails into an S3 data lake as Parquet, and set up the team’s S3 buckets and GitHub repo.\nCleaning. My EDA notebook parses, cleans and deduplicates the emails down to 255,170 unique messages, the messages table every teammate’s analysis builds on.\nEmbedding at scale. For search, Spark strips quoted replies, forwards and empty emails, then embeds 226,504 emails in parallel with all-MiniLM-L6-v2.\nSearch. A FAISS index with exact cosine similarity answers plain-English questions in under a second. Each result is joined to the sender’s network role and reply times from my teammates’ tables."
   },
   {
-    "objectID": "projects/binge-movie-app.html#results",
-    "href": "projects/binge-movie-app.html#results",
-    "title": "Binge: a movie review web app",
+    "objectID": "projects/enron-semantic-search.html#results",
+    "href": "projects/enron-semantic-search.html#results",
+    "title": "Searching Enron’s emails by meaning",
     "section": "Results",
-    "text": "Results\nQuery optimization and better data structures improved feature response time by 30%.\n\n  Open the live site ↗\n  ← All projects"
+    "text": "Results\n\n  517,401raw emails ingested into the S3 data lakeingestion\n  255,170unique emails after parsing and deduplicationEDA\n  &lt; 1 sto search 226,504 embedded emailsFAISS exact cosine\n\nPlain questions surfaced the documents investigators cared about without keyword matching, including the Raptor unwind emails, the October 2001 document-preservation notices, and emails from persons of interest about debt funding."
+  },
+  {
+    "objectID": "projects/enron-semantic-search.html#what-i-learned",
+    "href": "projects/enron-semantic-search.html#what-i-learned",
+    "title": "Searching Enron’s emails by meaning",
+    "section": "What I learned",
+    "text": "What I learned\nMost of the work was in the cleaning. Quoted replies and forwards repeat the same text thousands of times, so stripping them first made search results far more useful than tuning the model would have.\n\n  Read the final report ↗\n  See the code ↗\n  ← All projects"
+  },
+  {
+    "objectID": "projects/refbot.html",
+    "href": "projects/refbot.html",
+    "title": "RefBot: an AI referee for game night",
+    "section": "",
+    "text": "Team5 people · I was organizer and AI models lead\n  CourseDSAN 6725, Applied Generative AI\n  ModelsQwen3 and Llama 3.1 (Ollama), Gemini\n  ToolsPython, tool calling, SwiftUI, VM deploy"
+  },
+  {
+    "objectID": "projects/refbot.html#the-question",
+    "href": "projects/refbot.html#the-question",
+    "title": "RefBot: an AI referee for game night",
+    "section": "The question",
+    "text": "The question\nEvery card game night has the same argument: “That’s not allowed.” “Yes it is.” We wanted an app that settles it at the table and shows the rule behind each call. The hard part isn’t getting an AI to answer. It’s getting it to answer only when it can point to the rule, and to say “I can’t tell” otherwise."
+  },
+  {
+    "objectID": "projects/refbot.html#what-refbot-does",
+    "href": "projects/refbot.html#what-refbot-does",
+    "title": "RefBot: an AI referee for game night",
+    "section": "What RefBot does",
+    "text": "What RefBot does\n\nAsk a rule: type a question like “How many cards does each person get?” and get the answer with the rulebook page it comes from.\nCheck a play: describe a disputed play in words and get a ruling (legal, illegal or can’t tell) with the cited rule.\nCamera review: prop the phone up and let it watch. It keeps the last 30 seconds of silent video on the phone and only uploads a clip when you tap Review."
+  },
+  {
+    "objectID": "projects/refbot.html#my-part",
+    "href": "projects/refbot.html#my-part",
+    "title": "RefBot: an AI referee for game night",
+    "section": "My part",
+    "text": "My part\nI organized the team and led the AI models work. I split the project into roles and wrote 49 of our 50 GitHub task issues, so everyone had clear, assigned work.\ntool-calling agentOllamaQwen3 · Llama 3.1Geminicitation guardraileval harnessvideo validation\n\nLocal-model rulebook agent. I built the agent that runs open-source models locally through Ollama. The model uses tools to list, search and read rules, then cites one. Code rejects its answer unless the cited rule exists, the model actually read it, and a second model check confirms the rule supports the answer. Every run has hard limits on steps and cost.\nEvaluation foundation. I wrote the first scoring script, a keyword-search baseline, and the 24 reviewed seed questions our later test sets built on.\nVideo review, end to end. I added clip uploads to the server, which checks that a file is a real MP4 with video frames and at most 30 seconds long before any model sees it. Then I connected Gemini to judge Wild Draw Four plays. RefBot attaches the rule itself, so the model never writes the citation, and it declines on low confidence or when a call would go over budget.\nPaper and presentation. I wrote the camera reviewer and hosted-model risk sections of our paper, restyled the deck, and presented the architecture and guardrails."
+  },
+  {
+    "objectID": "projects/refbot.html#results",
+    "href": "projects/refbot.html#results",
+    "title": "RefBot: an AI referee for game night",
+    "section": "Results",
+    "text": "Results\n\n  73%local Qwen3 agent accuracy, vs 67% for keyword searchfrozen 52-question test set\n  7 / 10camera clips judged correctly with the full rulebook (4/10 with the short rule)staged UNO pilot\n  &lt; 1¢per clip for a Gemini camera rulingmeasured cost"
+  },
+  {
+    "objectID": "projects/refbot.html#what-the-demo-showed",
+    "href": "projects/refbot.html#what-the-demo-showed",
+    "title": "RefBot: an AI referee for game night",
+    "section": "What the demo showed",
+    "text": "What the demo showed\nWe filmed a real game to test RefBot where it’s meant to be used. Text questions and described plays worked well. The camera was more honest about its limits than we expected:\n\nRight verdict, wrong reason. A player put down two red twos in one turn. Gemini called it illegal, but for the wrong reason: a silent clip can’t hear the color someone calls out.\nMisread cards. From across the table, Gemini read two Draw Twos as Reverses and approved an illegal stack.\nRefusing outside its rules. Asked about UNO Flip, which isn’t in our rulebook collection, RefBot spotted the different edition and declined to answer instead of guessing.\n\nThat’s why the app shows what the model saw right next to each ruling. If it doesn’t match the table, players can move the camera closer, describe the play in words, or check the cited rule themselves."
+  },
+  {
+    "objectID": "projects/refbot.html#what-i-learned",
+    "href": "projects/refbot.html#what-i-learned",
+    "title": "RefBot: an AI referee for game night",
+    "section": "What I learned",
+    "text": "What I learned\nThe most useful safeguards were plain code, not more prompting: checking that a cited rule exists, that the model read it, and attaching the citation ourselves. Measuring every model against a simple keyword baseline also kept us honest about when a bigger model actually helped.\n\n  ← All projects"
+  },
+  {
+    "objectID": "work.html",
+    "href": "work.html",
+    "title": "Work",
+    "section": "",
+    "text": "Spark · AWS\n\n\nDSAN 6000 · Georgetown\nSearching Enron's emails by meaning\nBig data pipeline on AWS that cleans the Enron email corpus and lets you search 226,504 emails in plain English, finding key documents without matching keywords.\n226,504 emails searchable in under a second\nCase study →\n\n\n\n\n\n\nGenAI · Agents\n\n\nDSAN 6725 · Georgetown\nRefBot: an AI referee for game night\nAn iPhone app and multi-agent system that answers UNO rules questions with the exact rule and page, checks disputed plays, and reviews short video clips with Gemini.\n73% vs 67% local Qwen3 agent vs keyword search\nCase study →\n\n\n\n\n\n\nMLOps · Search\n\n\nDSAN 6700 · Georgetown\nEenie Meenie Movies\nEach person writes what they're in the mood for, and the app finds the one movie that fits everyone best. Semantic search over 30,000 films, deployed in Docker with monitoring and load tests.\n+87.5% nDCG@10 over keyword search\nCase study →\n\n\n\n\n\n\nData viz · D3\n\n\nDSAN 5200 · Georgetown\nThe Vanishing Entry Point\nWhy the job market got harder for new grads. Five public datasets in an interactive story with Chart.js and a D3 explorer of 74 majors.\n46% fewer hires than postings implied\nCase study →\n\n\n\n\n\n\nStatistics · R\n\n\nDSAN 5100 · Georgetown\nWhat actually drives Americans to vote?\n23 elections in six states, tested against unemployment, housing prices, crime and Election Day weather.\n+5.47 pts swing vs. blue states, p = 0.0012\nCase study →\n\n\n\n\n\n\nNLP · Python\n\n\nDSAN 5000 · Georgetown\nThe Menendez Brothers, from courtroom to comments section\n2,840 news articles, archives and YouTube comments tracing 35 years of shifting public narrative.\n96.8% test accuracy, Naive Bayes classifier\nCase study →\n\n\n\n\n\n\nSQL · PostgreSQL\n\n\nDSAN 6300 · Georgetown\nA deep dive into U.S. airline performance\nA dimensional model over 600,000+ DOT flight records, queried in PostgreSQL and charted in R.\n2,620 min longest delay found\nCase study →\n\n\n\n\n\nR\nBI & automation\n\n\nDepartment of National Defence\nRequest intake portal\nMicrosoft Forms, Power Automate and Azure DevOps wired together to standardize request intake and tracking.\n80% less manual data entry\nCase study →\n\n\n\n\n\nB\nWeb · SQL\n\n\nuOttawa · ADM 4379\nBinge: a movie review web app\nA responsive SQL-backed movie review app over 20,000+ records, built with HTML, CSS and PHP.\n30% faster feature response after query tuning\nCase study →\n\n\n\n\n\nC\nData mining\n\n\nuOttawa · ADM 3308\nClustering 5,456 travel reviews\nK-Means on 5,456 Google reviews to find customer sentiment segments for content personalization.\n5,456 Google reviews clustered\nCase study →\n\n\n\n\n\nW\nPython\n\n\nuOttawa · ADM 4311\nWoof Woof: a dog adoption app\nA Jupyter-based Python app with login, service search and an adoption workflow, built from core data structures.\nPython lists, dictionaries and control flow\nCase study →\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Business training, data science tools.",
+    "section": "",
+    "text": "About\n    Business training, data science tools.\n    I started out as an accounting major at the University of Ottawa, quickly realized it wasn’t for me, and switched to business technology management. Then I spent two years at the Department of National Defence turning SAP and CRM data into dashboards and automations people actually used.\n    That work showed me how much a good question and clean data matter. I came to Georgetown for the statistics and machine learning, and now I build data pipelines and dashboards for the School of Medicine. In between, I automated subscription and newsletter reporting at AL-Monitor.\n    I like problems where the hard part is getting the data right: reconciling sources that don’t agree, catching the records a report silently drops, and turning the result into something a busy person can read in a minute.\n    Outside of data, I love horse riding. Every new place I visit, I try to find a ranch and take the horses out for a ride.\n    \n      Analysis & MLRegression, classification, clustering (K-Means, DBSCAN), PCA, t-SNE, NLP (TF-IDF, sentiment, topic modeling), A/B testing, Bayesian inference, ARIMA\n      Languages & dataPython (pandas, NumPy, scikit-learn, PyTorch, NLTK), R (tidyverse, ggplot2), SQL, PostgreSQL, REST APIs, ETL pipelines, D3.js\n      BI & platformsPower BI (DAX, star schemas), Looker Studio, Power Apps, Power Automate, Microsoft Fabric, Azure DevOps, AWS, Git\n    \n    \n      See my work\n      Résumé\n      Download PDF ↓"
   }
 ]

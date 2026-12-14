@@ -1,0 +1,65 @@
+---
+title: "Eenie Meenie Movies"
+subtitle: "A group movie recommender, built and run like a production app."
+description: "Each person writes what they're in the mood for, and the app finds the one movie that fits everyone best. Semantic search over 30,000 films, deployed in Docker with monitoring and load tests."
+date: 2026-12-02
+image: ../assets/img/eenie-meenie-movies.jpg
+categories: [ML deployment, Vector search, Front end]
+course: "DSAN 6700 · Georgetown"
+cat_label: "MLOps · Search"
+stat: "+87.5%"
+stat_text: "nDCG@10 over keyword search"
+---
+
+```{=html}
+<div class="cs-facts">
+  <div><span>Team</span>Ellie Byrd, Erin Brzusek, Noelle Martell &amp; Nkem Okweye</div>
+  <div><span>Course</span>DSAN 6700, Machine Learning App Deployment</div>
+  <div><span>Data</span>~30,000 movies (IMDb lists + TMDB API)</div>
+  <div><span>Tools</span>FastAPI, Qdrant, Docker, Caddy, Prometheus, Grafana</div>
+</div>
+<img class="cs-cover" src="../assets/img/eenie-meenie-movies.jpg" alt="Eenie Meenie Movies home page: Pick a movie everyone's into">
+```
+
+## The question
+
+Picking a movie as a group takes longer than watching one. We wanted an app where each person privately writes what they're in the mood for ("cozy and funny", "a clever twist") and the app finds the movie where everyone's picks overlap.
+
+## How it works
+
+```{=html}
+<div class="methods"><span>bge-small-en-v1.5 embeddings</span><span>Qdrant vector search</span><span>Nash group scoring</span><span>FastAPI background jobs</span><span>Docker Compose</span><span>Caddy HTTPS</span><span>Prometheus · Grafana</span><span>Locust</span><span>GitHub Actions CI</span></div>
+```
+
+Each mood is embedded and searched against about 30,000 movie descriptions in a Qdrant vector database. Candidates are scored for the whole group with the Nash rule (a geometric mean), so one person can't be ignored to please the others. The app runs as six Docker containers on a Jetstream2 cloud VM, with rate limits, a monitored reliability target, and a CI pipeline that lints, type checks, tests, scans for secrets and builds the images.
+
+## My part
+
+- **The whole front end.** I designed and built the web app in HTML, CSS and JavaScript, served from FastAPI and connected to the group recommendation API. I redesigned it and fixed the issues that came up in user testing.
+- **HTTPS and friendlier errors.** I set up Caddy so the server only exposes ports 80 and 443, and added retry handling with a countdown when the API is busy (429 and 503 responses).
+- **Backups.** I wrote the Qdrant backup and restore scripts and ran the restore test on the live VM.
+- **Documentation.** I drew the solution and technical architecture diagrams, and wrote the runbook, project docs and docstrings across the codebase.
+
+## Results
+
+```{=html}
+<div class="results">
+  <div class="res"><b>+87.5%</b><span>nDCG@10 for vector search over a BM25 keyword baseline</span><i>MovieLens Tag Genome queries</i></div>
+  <div class="res"><b>+74.4%</b><span>MRR over the same baseline</span><i>MovieLens Tag Genome queries</i></div>
+  <div class="res"><b>3,395</b><span>requests from 95 simulated users with 0 failures</span><i>Locust capacity test</i></div>
+  <div class="res"><b>4.6 s</b><span>95th percentile for a full group recommendation under that load</span><i>Locust capacity test</i></div>
+</div>
+```
+
+That fits what we expected going in: mood words like "quirky" rarely appear word for word in a plot summary, so keyword search can't find them, while meaning-based search can.
+
+## What I learned
+
+Shipping the model was the easy part. Most of the work was making it dependable: clear messages when the server is busy, backups we had actually restored, and dashboards that told us when something broke before users did.
+
+```{=html}
+<div class="btns" style="margin-top:2rem">
+  <a class="btn-pill p" href="https://github.com/rvt9bx/dsan6700-project">See the code ↗</a>
+  <a class="btn-pill s" href="../work.html">← All projects</a>
+</div>
+```

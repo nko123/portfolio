@@ -1,0 +1,75 @@
+---
+title: "RefBot: an AI referee for game night"
+subtitle: "Card game rulings that cite the rulebook, or admit they can't."
+description: "An iPhone app and multi-agent system that answers UNO rules questions with the exact rule and page, checks disputed plays, and reviews short video clips with Gemini."
+date: 2026-12-08
+image: ../assets/img/refbot.jpg
+categories: [Generative AI, LLM agents, Evaluation]
+course: "DSAN 6725 · Georgetown"
+cat_label: "GenAI · Agents"
+stat: "73% vs 67%"
+stat_text: "local Qwen3 agent vs keyword search"
+---
+
+```{=html}
+<div class="cs-facts">
+  <div><span>Team</span>5 people · I was organizer and AI models lead</div>
+  <div><span>Course</span>DSAN 6725, Applied Generative AI</div>
+  <div><span>Models</span>Qwen3 and Llama 3.1 (Ollama), Gemini</div>
+  <div><span>Tools</span>Python, tool calling, SwiftUI, VM deploy</div>
+</div>
+<img class="cs-cover" src="../assets/img/refbot.jpg" alt="RefBot's camera review screen next to UNO cards on a table" style="object-position:50% 55%">
+```
+
+## The question
+
+Every card game night has the same argument: "That's not allowed." "Yes it is." We wanted an app that settles it at the table and shows the rule behind each call. The hard part isn't getting an AI to answer. It's getting it to answer only when it can point to the rule, and to say "I can't tell" otherwise.
+
+## What RefBot does
+
+- **Ask a rule:** type a question like "How many cards does each person get?" and get the answer with the rulebook page it comes from.
+- **Check a play:** describe a disputed play in words and get a ruling (legal, illegal or can't tell) with the cited rule.
+- **Camera review:** prop the phone up and let it watch. It keeps the last 30 seconds of silent video on the phone and only uploads a clip when you tap Review.
+
+## My part
+
+I organized the team and led the AI models work. I split the project into roles and wrote 49 of our 50 GitHub task issues, so everyone had clear, assigned work.
+
+```{=html}
+<div class="methods"><span>tool-calling agent</span><span>Ollama</span><span>Qwen3 · Llama 3.1</span><span>Gemini</span><span>citation guardrail</span><span>eval harness</span><span>video validation</span></div>
+```
+
+- **Local-model rulebook agent.** I built the agent that runs open-source models locally through Ollama. The model uses tools to list, search and read rules, then cites one. Code rejects its answer unless the cited rule exists, the model actually read it, and a second model check confirms the rule supports the answer. Every run has hard limits on steps and cost.
+- **Evaluation foundation.** I wrote the first scoring script, a keyword-search baseline, and the 24 reviewed seed questions our later test sets built on.
+- **Video review, end to end.** I added clip uploads to the server, which checks that a file is a real MP4 with video frames and at most 30 seconds long before any model sees it. Then I connected Gemini to judge Wild Draw Four plays. RefBot attaches the rule itself, so the model never writes the citation, and it declines on low confidence or when a call would go over budget.
+- **Paper and presentation.** I wrote the camera reviewer and hosted-model risk sections of our paper, restyled the deck, and presented the architecture and guardrails.
+
+## Results
+
+```{=html}
+<div class="results">
+  <div class="res"><b>73%</b><span>local Qwen3 agent accuracy, vs 67% for keyword search</span><i>frozen 52-question test set</i></div>
+  <div class="res"><b>7 / 10</b><span>camera clips judged correctly with the full rulebook (4/10 with the short rule)</span><i>staged UNO pilot</i></div>
+  <div class="res"><b>&lt; 1¢</b><span>per clip for a Gemini camera ruling</span><i>measured cost</i></div>
+</div>
+```
+
+## What the demo showed
+
+We filmed a real game to test RefBot where it's meant to be used. Text questions and described plays worked well. The camera was more honest about its limits than we expected:
+
+- **Right verdict, wrong reason.** A player put down two red twos in one turn. Gemini called it illegal, but for the wrong reason: a silent clip can't hear the color someone calls out.
+- **Misread cards.** From across the table, Gemini read two Draw Twos as Reverses and approved an illegal stack.
+- **Refusing outside its rules.** Asked about UNO Flip, which isn't in our rulebook collection, RefBot spotted the different edition and declined to answer instead of guessing.
+
+That's why the app shows what the model saw right next to each ruling. If it doesn't match the table, players can move the camera closer, describe the play in words, or check the cited rule themselves.
+
+## What I learned
+
+The most useful safeguards were plain code, not more prompting: checking that a cited rule exists, that the model read it, and attaching the citation ourselves. Measuring every model against a simple keyword baseline also kept us honest about when a bigger model actually helped.
+
+```{=html}
+<div class="btns" style="margin-top:2rem">
+  <a class="btn-pill s" href="../work.html">← All projects</a>
+</div>
+```

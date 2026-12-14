@@ -1,51 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://nko123.github.io/portfolio/about.html</loc>
-    <lastmod>2026-11-09T19:23:09.533Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nko123.github.io/portfolio/work.html</loc>
-    <lastmod>2026-10-21T08:02:26.266Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nko123.github.io/portfolio/projects/review-clustering.html</loc>
-    <lastmod>2026-10-21T08:00:22.554Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nko123.github.io/portfolio/projects/airline-performance.html</loc>
-    <lastmod>2026-10-21T08:00:22.548Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nko123.github.io/portfolio/projects/dog-adoption.html</loc>
-    <lastmod>2026-10-21T08:00:22.584Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nko123.github.io/portfolio/projects/voter-turnout.html</loc>
-    <lastmod>2026-10-21T08:00:22.544Z</lastmod>
+    <loc>https://nko123.github.io/portfolio/index.html</loc>
+    <lastmod>2026-12-14T06:24:26.654Z</lastmod>
   </url>
   <url>
     <loc>https://nko123.github.io/portfolio/resume.html</loc>
-    <lastmod>2026-11-09T19:23:09.534Z</lastmod>
+    <lastmod>2026-12-14T06:20:07.586Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nko123.github.io/portfolio/projects/review-clustering.html</loc>
+    <lastmod>2026-12-14T06:20:07.586Z</lastmod>
   </url>
   <url>
     <loc>https://nko123.github.io/portfolio/projects/request-portal.html</loc>
-    <lastmod>2026-10-21T08:00:22.550Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nko123.github.io/portfolio/projects/menendez-narratives.html</loc>
-    <lastmod>2026-10-21T08:00:29.824Z</lastmod>
-  </url>
-  <url>
-    <loc>https://nko123.github.io/portfolio/projects/vanishing-entry-point.html</loc>
-    <lastmod>2026-10-21T08:00:22.542Z</lastmod>
+    <lastmod>2026-12-14T06:20:07.586Z</lastmod>
   </url>
   <url>
     <loc>https://nko123.github.io/portfolio/projects/binge-movie-app.html</loc>
-    <lastmod>2026-10-21T08:00:22.552Z</lastmod>
+    <lastmod>2026-12-14T06:20:07.586Z</lastmod>
   </url>
   <url>
-    <loc>https://nko123.github.io/portfolio/index.html</loc>
-    <lastmod>2026-11-09T19:23:09.533Z</lastmod>
+    <loc>https://nko123.github.io/portfolio/projects/menendez-narratives.html</loc>
+    <lastmod>2026-12-14T06:20:07.586Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nko123.github.io/portfolio/projects/airline-performance.html</loc>
+    <lastmod>2026-12-14T06:20:07.586Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nko123.github.io/portfolio/projects/dog-adoption.html</loc>
+    <lastmod>2026-12-14T06:20:07.586Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nko123.github.io/portfolio/projects/voter-turnout.html</loc>
+    <lastmod>2026-12-14T06:20:07.586Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nko123.github.io/portfolio/projects/eenie-meenie-movies.html</loc>
+    <lastmod>2026-12-14T06:23:25.526Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nko123.github.io/portfolio/projects/vanishing-entry-point.html</loc>
+    <lastmod>2026-12-14T06:20:07.586Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nko123.github.io/portfolio/projects/enron-semantic-search.html</loc>
+    <lastmod>2026-12-14T06:23:20.358Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nko123.github.io/portfolio/projects/refbot.html</loc>
+    <lastmod>2026-12-14T06:22:56.394Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nko123.github.io/portfolio/work.html</loc>
+    <lastmod>2026-12-14T06:20:07.586Z</lastmod>
+  </url>
+  <url>
+    <loc>https://nko123.github.io/portfolio/about.html</loc>
+    <lastmod>2026-12-14T06:20:07.574Z</lastmod>
   </url>
 </urlset>

@@ -1,0 +1,61 @@
+---
+title: "Searching Enron's emails by meaning"
+subtitle: "A Spark pipeline on AWS over 517,000 emails from a company in collapse."
+description: "Big data pipeline on AWS that cleans the Enron email corpus and lets you search 226,504 emails in plain English, finding key documents without matching keywords."
+date: 2026-12-13
+image: ../assets/img/enron-search.jpg
+categories: [Big data, Spark, AWS, NLP]
+course: "DSAN 6000 · Georgetown"
+cat_label: "Spark · AWS"
+stat: "226,504"
+stat_text: "emails searchable in under a second"
+---
+
+```{=html}
+<div class="cs-facts">
+  <div><span>Team</span>Noelle Martell, Hillary Metcheka &amp; Nkem Okweye</div>
+  <div><span>Course</span>DSAN 6000, Big Data and Cloud Computing</div>
+  <div><span>Data</span>Enron Email Corpus, 517,401 raw emails</div>
+  <div><span>Tools</span>PySpark, AWS S3 and EC2, Parquet, FAISS</div>
+</div>
+<img class="cs-cover" src="../assets/img/enron-search.jpg" alt="Pipeline diagram from the raw Enron corpus through S3 and Spark to three research questions">
+```
+
+## The question
+
+Enron left behind one of the largest public email collections ever released. Our team asked three questions about how the company communicated as it collapsed: **when** the network changed, **who** behaved differently, and **what** the important emails said. I owned the third: can you find the emails that mattered by searching for their meaning, not their exact words?
+
+## The pipeline
+
+```{=html}
+<div class="methods"><span>S3 data lake + data mart</span><span>Parquet</span><span>PySpark</span><span>all-MiniLM-L6-v2</span><span>FAISS</span><span>EC2</span><span>Quarto report</span></div>
+```
+
+- **Ingestion.** I wrote the script that streams the 517,401 raw emails into an S3 data lake as Parquet, and set up the team's S3 buckets and GitHub repo.
+- **Cleaning.** My EDA notebook parses, cleans and deduplicates the emails down to 255,170 unique messages, the `messages` table every teammate's analysis builds on.
+- **Embedding at scale.** For search, Spark strips quoted replies, forwards and empty emails, then embeds 226,504 emails in parallel with `all-MiniLM-L6-v2`.
+- **Search.** A FAISS index with exact cosine similarity answers plain-English questions in under a second. Each result is joined to the sender's network role and reply times from my teammates' tables.
+
+## Results
+
+```{=html}
+<div class="results">
+  <div class="res"><b>517,401</b><span>raw emails ingested into the S3 data lake</span><i>ingestion</i></div>
+  <div class="res"><b>255,170</b><span>unique emails after parsing and deduplication</span><i>EDA</i></div>
+  <div class="res"><b>&lt; 1 s</b><span>to search 226,504 embedded emails</span><i>FAISS exact cosine</i></div>
+</div>
+```
+
+Plain questions surfaced the documents investigators cared about without keyword matching, including the Raptor unwind emails, the October 2001 document-preservation notices, and emails from persons of interest about debt funding.
+
+## What I learned
+
+Most of the work was in the cleaning. Quoted replies and forwards repeat the same text thousands of times, so stripping them first made search results far more useful than tuning the model would have.
+
+```{=html}
+<div class="btns" style="margin-top:2rem">
+  <a class="btn-pill p" href="https://no252-gu.github.io/dsan6000-enron-final-project/">Read the final report ↗</a>
+  <a class="btn-pill s" href="https://github.com/no252-gu/dsan6000-enron-final-project">See the code ↗</a>
+  <a class="btn-pill s" href="../work.html">← All projects</a>
+</div>
+```
